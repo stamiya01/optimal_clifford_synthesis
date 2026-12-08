@@ -1,24 +1,24 @@
-# clifford-depth: Python routines for low-depth synthesis of Clifford circuits
+# optimal-clifford-synthesis: Python routines for low-depth synthesis of Clifford circuits
 
-clifford-depth is a Python library for synthesizing Clifford operators on all-to-all connected qubits, without auxiliary qubits, in few layers of two-qubit gates, and it contains:
+optimal-clifford-synthesis implements the synthesis algorithms of the paper [arXiv:2609.20708](https://arxiv.org/abs/2609.20708) in Python. The algorithms synthesize Clifford operators into circuits of low two-qubit depth on all-to-all connected qubits without auxiliary qubits. The repository contains:
 
 - the heuristic synthesis;
 - the guaranteed construction;
 - an implementation of the construction of Maslov and Zindorf, used as the baseline;
 - the inputs and depths of the numerical experiments.
 
-## Python library
+## Installation
 
-The library needs Python 3.10 or later. You can install it with pip:
+The code needs Python 3.10 or later. You can install it with pip:
 
 ```sh
-pip install git+https://github.com/shirotamiya/optimal_clifford_synthesis.git@main
+pip install git+https://github.com/stamiya01/optimal_clifford_synthesis.git@main
 ```
 
 or by cloning the repository and installing the folder:
 
 ```sh
-git clone https://github.com/shirotamiya/optimal_clifford_synthesis.git
+git clone https://github.com/stamiya01/optimal_clifford_synthesis.git
 pip install ./optimal_clifford_synthesis
 ```
 
@@ -36,12 +36,14 @@ The stored depths were obtained with Python 3.13, NumPy 2.5.3, and SciPy 1.18.1.
 
 ## References and how to cite
 
-If you use this code, please cite:
+If you use this code, please cite the paper:
 
 ```bibtex
 @misc{tamiya2026worstcase,
-  title  = {The worst-case depth of {Clifford} circuits is asymptotically $4n/\log_2 n$},
-  author = {Tamiya, Shiro},
-  year   = {2026},
+  title         = {The worst-case depth of {Clifford} circuits is asymptotically $4n/\log_2 n$},
+  author        = {Tamiya, Shiro},
+  year          = {2026},
+  eprint        = {2609.20708},
+  archivePrefix = {arXiv},
 }
 ```

@@ -43,7 +43,7 @@ If you use this code, please cite the paper:
   title         = {The worst-case depth of {Clifford} circuits is asymptotically $4n/\log_2 n$},
   author        = {Tamiya, Shiro},
   year          = {2026},
-  eprint        = {2609.20708},
+  eprint        = {2612.11583},
   archivePrefix = {arXiv},
 }
 ```

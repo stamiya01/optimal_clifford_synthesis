@@ -1,6 +1,6 @@
 # optimal-clifford-synthesis: Python routines for low-depth synthesis of Clifford circuits
 
-optimal-clifford-synthesis implements the synthesis algorithms of the paper [arXiv:2609.20708](https://arxiv.org/abs/2609.20708) in Python. The algorithms synthesize Clifford operators into circuits of low two-qubit depth on all-to-all connected qubits without auxiliary qubits. The repository contains:
+optimal-clifford-synthesis implements the synthesis algorithms of the paper [arXiv:2612.11583](https://arxiv.org/abs/2612.11583) in Python. The algorithms synthesize Clifford operators into circuits of low two-qubit depth on all-to-all connected qubits without auxiliary qubits. The repository contains:
 
 - the heuristic synthesis;
 - the guaranteed construction;
